@@ -1,6 +1,11 @@
 # 绅士漫画直连
 DOMAIN-SUFFIX,wnacg.site,DIRECT
 DOMAIN-SUFFIX,wnimg2.cfd,DIRECT
+DOMAIN-SUFFIX,wncomics.shop,DIRECT
+DOMAIN-SUFFIX,wngallery.shop,DIRECT
+DOMAIN-SUFFIX,pagewn.shop,DIRECT
+DOMAIN-SUFFIX,wncomic.shop,DIRECT
+
 # 绅士漫画代理
 DOMAIN-SUFFIX,wnacg.com,绅士漫画
 DOMAIN-SUFFIX,wnacg.ru,绅士漫画
