@@ -1,10 +1,12 @@
 # 绅士漫画
+DOMAIN-SUFFIX,wnacghub.shop
+DOMAIN-SUFFIX,wnadult.shop
+DOMAIN-SUFFIX,westnote.shop
+DOMAIN-SUFFIX,wnacgfan.shop
 DOMAIN-SUFFIX,pagewn.shop
 DOMAIN-SUFFIX,wncomic.shop
 DOMAIN-SUFFIX,wngallery.shop
-DOMAIN-SUFFIX,wnmanga.shop
 DOMAIN-SUFFIX,cloudwn.shop
-DOMAIN-SUFFIX,wnacg.site
 # 绅士漫画图片
 DOMAIN-SUFFIX,wnimg2.cfd
 # 绅士漫画发布页
@@ -16,6 +18,9 @@ DOMAIN-SUFFIX,wnacg02.link
 DOMAIN-SUFFIX,wnacg.com
 DOMAIN-SUFFIX,wnacg.ru
 DOMAIN-SUFFIX,wnacg.buzz
+DOMAIN-SUFFIX,wnmanga.shop
+DOMAIN-SUFFIX,cloudwn.shop
+DOMAIN-SUFFIX,wnacg.site
 DOMAIN-SUFFIX,wn01.shop
 DOMAIN-SUFFIX,wn01.cfd
 DOMAIN-SUFFIX,wn06.ru
