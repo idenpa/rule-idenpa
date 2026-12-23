@@ -1,16 +1,16 @@
 # 绅士漫画
-#DOMAIN-SUFFIX,wndoujin.shop
-#DOMAIN-SUFFIX,wncomic.shop
-#DOMAIN-SUFFIX,wnbooks.shop
-#DOMAIN-SUFFIX,westnote.shop
-#DOMAIN-SUFFIX,wnacghub.shop
-#DOMAIN-SUFFIX,wnadult.shop
-#DOMAIN-SUFFIX,wnacgfan.shop
-#DOMAIN-SUFFIX,wngallery.shop
-#DOMAIN-SUFFIX,cloudwn.shop
-#DOMAIN-SUFFIX,pagewn.shop
+DOMAIN-SUFFIX,wndoujin.shop
+DOMAIN-SUFFIX,wncomic.shop
+DOMAIN-SUFFIX,wnbooks.shop
+DOMAIN-SUFFIX,westnote.shop
+DOMAIN-SUFFIX,wnacghub.shop
+DOMAIN-SUFFIX,wnadult.shop
+DOMAIN-SUFFIX,wnacgfan.shop
+DOMAIN-SUFFIX,wngallery.shop
+DOMAIN-SUFFIX,cloudwn.shop
+DOMAIN-SUFFIX,pagewn.shop
 # 绅士漫画图片
-#DOMAIN-SUFFIX,wnimg2.cfd
+DOMAIN-SUFFIX,wnimg2.cfd
 # 以下域名已被墙
 DOMAIN-SUFFIX,wnacg.com
 DOMAIN-SUFFIX,wnacg.ru
